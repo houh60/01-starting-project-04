@@ -1,0 +1,9 @@
+<input type="text" [formControl]="searchControl" />
+
+<ul>
+  <li *ngFor="let product of products">
+    <p>Title: {{ product.title }}</p>
+    <p>Price: ${{ product.price }}</p>
+    <p>Category: {{ product.category }}</p>
+  </li>
+</ul>

@@ -1,0 +1,11 @@
+<app-child
+  [childMessage]="parentMessage()"
+  (whichCase)="caseChanged($event)"
+  [(num)]="parentNum"
+></app-child>
+
+parentNum: {{ parentNum() }}
+
+<button (click)="ToggleCase()">
+  To {{ uppercase ? "Lowercase" : "Uppercase" }}
+</button>

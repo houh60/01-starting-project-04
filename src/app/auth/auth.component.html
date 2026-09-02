@@ -1,4 +1,4 @@
-<h2>Authenticate to access all resources</h2>
+<h2>Need Authentication to Access Search</h2>
 <form (ngSubmit)="onSubmit()">
   <p>
     <label>E-Mail</label>
@@ -6,11 +6,22 @@
   </p>
 
   <p>
-    <label>Password</label>
-    <input type="password" name="password" [(ngModel)]="password" />
+    <!-- <span *ngIf="isVisible" (appVisibility)="onVisible()">
+      <label>Password</label>
+      <input type="password" name="password" [(ngModel)]="password" />
+    </span> -->
+    <span *ngIf="isVisible" (appVisibility05)="onVisible()">
+      <label>Password</label>
+      <input type="password" name="password" [(ngModel)]="password" />
+    </span>
   </p>
 
   <p>
     <button>Login</button>
   </p>
+  <p>
+    <button (click)="toggleVisibility()">ToggleVisibility</button>
+  </p>
 </form>
+
+<p>{{ today | date: "short" : "+0800" : "zh-CN" }}</p>
